@@ -36,5 +36,5 @@ A modern, responsive landing page for a **Resume Builder** service. This page sh
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/resume-builder.git
+   https://github.com/rohit-shinde1237/Resume_Bulding_Application.git
 
