@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+
+    <nav class="navbar">
+  <div class="nav-content container">
+    <div class="logo">
+      <img src="./images/Logo.png" alt="Logo">
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </div>
+    <a href="#" class="btn">Contact Us</a>
+    <div class="hamburger" id="hamburger">
+      <script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.querySelector('.nav-links');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+</script>
+
+
+
+   
+   
+    </div>
+  </div>
+</nav>
+
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Your Resume <span class="highlight" ><br>Deserves A Yes
+      </span> Let’s <br>Make It Happen</h1>
+        <p>
+          If your resume isn’t getting responses, it’s time for an upgrade.
+          Get an ATS-optimized resume crafted by HR experts to help you land more interviews.
+        </p>
+        <div class="button-group">
+        <a href="#" class="btn btn-outline">RESUME PACKAGES</a>
+        <a href="#" class="btn btn-filled">CONTACT US</a>
+</div>
+
+      </div>
+      <div class="hero-image">
+        <img src="./images/Hero_img.png" alt="Hero Girl">
+        <div class="badge rating"><img src="./images/ratings.png" alt="rating"></div>
+        <div class="badge count"><img src="./images/Online_resume.png" alt="count"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You Get Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-heading">
+        <span class="tag">What You Get</span>
+        <h2>You’re Not Just <span class="highlight" style="color: #FA1239;">Another Applicant</span> And Your 
+          <br>Resume Shouldn’t Look Like One</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img src="./images/first.png" alt="Resume Format">
+          <h3>A Resume Format That Gets You Interviews</h3>
+          <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.</p>
+        </div>
+        <div class="feature-card">
+          <img src="./images/second.png" alt="Cover Letter">
+          <h3>A Cover Letter Style That Stands Out Strong</h3>
+          <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+        </div>
+        <div class="feature-card">
+          <img src="./images/CMS .png" alt="LinkedIn Profile">
+          <h3>A LinkedIn Profile That Works For You</h3>
+          <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+        </div>
+        <div class="feature-card">
+          <img src="./images/last.png" alt="Interview Strategy">
+          <h3>An Interview Strategy That Builds Confidence</h3>
+          <p>Interview preparation with real HR professionals so you speak clearly and confidently.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
